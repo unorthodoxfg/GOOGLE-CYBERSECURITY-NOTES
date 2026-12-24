@@ -275,4 +275,5 @@ During a suspected breach:
 
 ## Related Notes
 
-- [[INTRO TO CYBER]]
+- [[INTRO TO CYBER]] - Core CIA principles, analyst responsibilities, PII, and phishing
+- [[PROTECT AGAINST TRV]] - Controls, frameworks, compliance, PII handling, and security ethics

@@ -1,90 +1,253 @@
-​Hi there, glad to have you back! ​You're halfway done with the first course, so you're making great progress. ​In this section, ​we'll discuss how organizations protect themselves from threats, risks, and ​vulnerabilities by covering key principles such as: frameworks, controls, and ethics. ​To help you better understand how this relates to the role of a security analyst, ​we'll use an analogy. ​Imagine you want to plant a garden. You research, plan, prepare, ​and purchase materials while considering all the things that could ​potentially present a risk to your garden. ​You establish a plan to pull weeds, spray for bugs, ​and water your plants regularly to prevent issues or incidents. 
-​But as the days go by, unexpected problems arise. ​The weather has been unpredictable and ​pests have been aggressively trying to infiltrate your garden. ​You start implementing better ways to safeguard your garden by installing ​a surveillance camera, building a fence, and ​covering your plants with a canopy to keep your garden healthy and growing. ​Now that you have a better idea about the threats to your garden and ​how to keep your plants safe, ​you establish better policies and procedures to continuously monitor and ​safeguard your garden. ​In this way, security resembles a garden. ​It's an evolving industry that will challenge you to make continuous ​improvements to policies and procedures that help protect your organization and ​the people it serves. ​To that end, we'll introduce security frameworks and ​controls and explain why they're important. 
-​We'll also cover core components and specific examples of frameworks and ​controls, including the Confidentiality, Integrity, and ​Availability Triad, or CIA Triad. ​We'll end with the discussion about the ethics of security and ​share a few notable ethical concerns in the security field. ​Evolving security practices may seem a little abstract, but ​many of us use them every day. ​For example, I use security keys, which are a type of security control, ​as a second form of authentication to access my accounts. ​The keys ensure that only I can access my accounts, ​even if a password has been compromised. ​By improving confidentiality, ​they also assure me that the integrity of my accounts is intact. ​Having processes and procedures in place to organize security efforts and ​make informed decisions is important for any organization. 
+---
+title: Protect Against Threats, Risks, and Vulnerabilities
+tags:
+  - cybersecurity
+  - frameworks
+  - controls
+  - compliance
+  - ethics
+---
 
-​Hi, welcome back! ​Previously, we discussed frameworks ​and controls in general. ​In this video, you'll learn about ​specific frameworks and controls that organizations ​can voluntarily use to minimize ​risks to their data and to protect users. ​Let's get started! ​The CIA triad is a foundational model ​that helps inform how organizations consider ​risk when setting up systems and security policies. ​CIA stands for confidentiality, ​integrity, and availability. ​Confidentiality means that only authorized users ​can access specific assets or data. ​For example, strict access controls that ​define who should and should not have access to data, ​must be put in place to ensure ​confidential data remains safe. ​Integrity means the data is ​correct, authentic, and reliable. ​To maintain integrity, ​security professionals can use a form of ​data protection like encryption ​to safeguard data from being tampered with. ​Availability means data is ​accessible to those who are authorized to access it. ​Let's define a term that came up during ​our discussion of the CIA triad: ​asset. ​An asset is an item perceived as having value to an organization. ​And value is determined by the cost ​associated with the asset in question. ​For example, an application that stores sensitive data, ​such as social security numbers or bank accounts, ​is a valuable asset to an organization. ​It carries more risk and therefore requires ​tighter security controls in comparison ​to a website that shares publicly available news content. ​As you may remember, ​earlier in the course, ​we discussed frameworks and controls in general. ​Now, we'll discuss a specific framework developed by ​the U.S.-based National ​Institute of Standards and Technology: ​the Cybersecurity Framework, also ​referred to as the NIST CSF. ​The NIST Cybersecurity Framework is ​a voluntary framework that consists of standards, ​guidelines, and best practices ​to manage cybersecurity risk. ​It's important to become familiar with this framework ​because security teams use it as ​a baseline to manage short and long-term risk. ​Managing and mitigating risks and protecting ​an organization's assets from ​threat actors are key goals for security professionals. ​Understanding the different motives ​a threat actor may have, ​alongside identifying your organization's ​most valuable assets is important. ​Some of the most dangerous threat actors ​to consider are disgruntled employees. ​They are the most dangerous because they often have ​access to sensitive information ​and know where to find it. ​In order to reduce this type of risk, ​security professionals would use ​the principle of availability, ​as well as organizational guidelines ​based on frameworks to ensure ​staff members can only access ​the data they need to perform their jobs. ​Threat actors originate from all across the globe, ​and a diverse workforce of security professionals ​helps organizations identify attackers' intentions. ​A variety of perspectives can assist organizations in ​understanding and mitigating ​the impact of malicious activity. ​That concludes our introduction to ​the CIA triad and NIST CSF framework, ​which are used to develop processes to ​secure organizations and the people they serve. ​You may be asked in an interview if you ​know about security frameworks and principles. ​Or you may be asked to explain how they're ​used to secure organizational assets. ​In either case, throughout this program, ​you'll have multiple opportunities ​to learn more about them ​and apply what we've discussed to real-world situations. ​Coming up, we'll discuss ​the ethics of security. See you soon! ​Hi, welcome back! ​Previously, we discussed frameworks ​and controls in general. ​In this video, you'll learn about ​specific frameworks and controls that organizations ​can voluntarily use to minimize ​risks to their data and to protect users. ​Let's get started! ​The CIA triad is a foundational model ​that helps inform how organizations consider ​risk when setting up systems and security policies. ​CIA stands for confidentiality, ​integrity, and availability. ​Confidentiality means that only authorized users ​can access specific assets or data. ​For example, strict access controls that ​define who should and should not have access to data, ​must be put in place to ensure ​confidential data remains safe. ​Integrity means the data is ​correct, authentic, and reliable. ​To maintain integrity, ​security professionals can use a form of ​data protection like encryption ​to safeguard data from being tampered with. ​Availability means data is ​accessible to those who are authorized to access it. ​Let's define a term that came up during ​our discussion of the CIA triad: ​asset. ​An asset is an item perceived as having value to an organization. ​And value is determined by the cost ​associated with the asset in question. ​For example, an application that stores sensitive data, ​such as social security numbers or bank accounts, ​is a valuable asset to an organization. ​It carries more risk and therefore requires ​tighter security controls in comparison ​to a website that shares publicly available news content. ​As you may remember, ​earlier in the course, ​we discussed frameworks and controls in general. ​Now, we'll discuss a specific framework developed by ​the U.S.-based National ​Institute of Standards and Technology: ​the Cybersecurity Framework, also ​referred to as the NIST CSF. ​The NIST Cybersecurity Framework is ​a voluntary framework that consists of standards, ​guidelines, and best practices ​to manage cybersecurity risk. ​It's important to become familiar with this framework ​because security teams use it as ​a baseline to manage short and long-term risk. ​Managing and mitigating risks and protecting ​an organization's assets from ​threat actors are key goals for security professionals. ​Understanding the different motives ​a threat actor may have, ​alongside identifying your organization's ​most valuable assets is important. ​Some of the most dangerous threat actors ​to consider are disgruntled employees. ​They are the most dangerous because they often have ​access to sensitive information ​and know where to find it. ​In order to reduce this type of risk, ​security professionals would use ​the principle of availability, ​as well as organizational guidelines ​based on frameworks to ensure ​staff members can only access ​the data they need to perform their jobs. ​Threat actors originate from all across the globe, ​and a diverse workforce of security professionals ​helps organizations identify attackers' intentions. ​A variety of perspectives can assist organizations in ​understanding and mitigating ​the impact of malicious activity. ​That concludes our introduction to ​the CIA triad and NIST CSF framework, ​which are used to develop processes to ​secure organizations and the people they serve. ​You may be asked in an interview if you ​know about security frameworks and principles. ​Or you may be asked to explain how they're ​used to secure organizational assets. ​In either case, throughout this program, ​you'll have multiple opportunities ​to learn more about them ​and apply what we've discussed to real-world situations. ​Coming up, we'll discuss ​the ethics of security. See you soon! ​Hi, welcome back! ​Previously, we discussed frameworks ​and controls in general. ​In this video, you'll learn about ​specific frameworks and controls that organizations ​can voluntarily use to minimize ​risks to their data and to protect users. ​Let's get started! ​The CIA triad is a foundational model ​that helps inform how organizations consider ​risk when setting up systems and security policies. ​CIA stands for confidentiality, ​integrity, and availability. ​Confidentiality means that only authorized users ​can access specific assets or data. ​For example, strict access controls that ​define who should and should not have access to data, ​must be put in place to ensure ​confidential data remains safe. ​Integrity means the data is ​correct, authentic, and reliable. ​To maintain integrity, ​security professionals can use a form of ​data protection like encryption ​to safeguard data from being tampered with. ​Availability means data is ​accessible to those who are authorized to access it. ​Let's define a term that came up during ​our discussion of the CIA triad: ​asset. ​An asset is an item perceived as having value to an organization. ​And value is determined by the cost ​associated with the asset in question. ​For example, an application that stores sensitive data, ​such as social security numbers or bank accounts, ​is a valuable asset to an organization. ​It carries more risk and therefore requires ​tighter security controls in comparison ​to a website that shares publicly available news content. ​As you may remember, ​earlier in the course, ​we discussed frameworks and controls in general. ​Now, we'll discuss a specific framework developed by ​the U.S.-based National ​Institute of Standards and Technology: ​the Cybersecurity Framework, also ​referred to as the NIST CSF. ​The NIST Cybersecurity Framework is ​a voluntary framework that consists of standards, ​guidelines, and best practices ​to manage cybersecurity risk. ​It's important to become familiar with this framework ​because security teams use it as ​a baseline to manage short and long-term risk. ​Managing and mitigating risks and protecting ​an organization's assets from ​threat actors are key goals for security professionals. ​Understanding the different motives ​a threat actor may have, ​alongside identifying your organization's ​most valuable assets is important. ​Some of the most dangerous threat actors ​to consider are disgruntled employees. ​They are the most dangerous because they often have ​access to sensitive information ​and know where to find it. ​In order to reduce this type of risk, ​security professionals would use ​the principle of availability, ​as well as organizational guidelines ​based on frameworks to ensure ​staff members can only access ​the data they need to perform their jobs. ​Threat actors originate from all across the globe, ​and a diverse workforce of security professionals ​helps organizations identify attackers' intentions. ​A variety of perspectives can assist organizations in ​understanding and mitigating ​the impact of malicious activity. ​That concludes our introduction to ​the CIA triad and NIST CSF framework, ​which are used to develop processes to ​secure organizations and the people they serve. ​You may be asked in an interview if you ​know about security frameworks and principles. ​Or you may be asked to explain how they're ​used to secure organizational assets. ​In either case, throughout this program, ​you'll have multiple opportunities ​to learn more about them ​and apply what we've discussed to real-world situations. ​Coming up, we'll discuss ​the ethics of security: Added to Selection. Press [CTRL + S] to save as a note : Added to Selection. Press [CTRL + S] to save as a note : Added to Selection. Press [CTRL + S] to save as a note
+# Protect Against Threats, Risks, and Vulnerabilities
 
-Controls, frameworks, and compliance
+## 1. Security Lifecycle
 
-Previously, you were introduced to security frameworks and how they provide a structured approach to implementing a security lifecycle. As a reminder, a security lifecycle is a constantly evolving set of policies and standards. In this reading, you will learn more about how security frameworks, controls, and compliance regulations—or laws—are used together to manage security and make sure everyone does their part to minimize risk.
+A security lifecycle is an evolving set of policies and procedures that protect an organization and the people it serves.
 
-How controls, frameworks, and compliance are related
-The confidentiality, integrity, and availability (CIA) triad is a model that helps inform how organizations consider risk when setting up systems and security policies. 
+An effective security lifecycle includes:
 
-A triangle representing the CIA (confidentiality, integrity, availability) triad
-CIA are the three foundational principles used by cybersecurity professionals to establish appropriate controls that mitigate threats, risks, and vulnerabilities.
+1. Identifying assets and likely threats.
+2. Assessing risk and prioritizing safeguards.
+3. Implementing controls and procedures.
+4. Monitoring for incidents and vulnerabilities.
+5. Improving policies and defenses continuously.
 
-As you may recall, security controls are safeguards designed to reduce specific security risks. So they are used alongside frameworks to ensure that security goals and processes are implemented correctly and that organizations meet regulatory compliance requirements.
+The garden analogy illustrates this process: prepare for known risks, install safeguards, monitor the environment, and adjust the plan as new threats appear.
 
-Security frameworks are guidelines used for building plans to help mitigate risks and threats to data and privacy. They have four core components:
+---
 
-Identifying and documenting security goals 
+## 2. CIA Triad
 
-Setting guidelines to achieve security goals 
+The **CIA triad** is a foundational model for determining risk and establishing security controls.
 
-Implementing strong security processes
+| Principle | Meaning | Example control |
+|---|---|---|
+| **Confidentiality** | Only authorized users can access specific assets or data | Least privilege, multifactor authentication, encryption |
+| **Integrity** | Data is correct, authentic, and reliable | Encryption, hashing, digital signatures, change monitoring |
+| **Availability** | Authorized users can access data and systems when needed | Redundant systems, backups, capacity planning, incident recovery |
 
-Monitoring and communicating results
+Security teams use the CIA triad to evaluate how a threat may affect organizational assets.
 
-Compliance is the process of adhering to internal standards and external regulations.
+### Asset
 
-Specific controls, frameworks, and compliance
-The National Institute of Standards and Technology (NIST) is a U.S.-based agency that develops multiple voluntary compliance frameworks that organizations worldwide can use to help manage risk. The more aligned an organization is with compliance, the lower the risk.
+An **asset** is an item perceived as having value to an organization. Value depends on the cost and impact associated with the asset.
 
-Examples of frameworks include the NIST Cybersecurity Framework (CSF) and the NIST Risk Management Framework (RMF). 
+- A sensitive-data application is a high-value asset and needs stronger controls.
+- A public news website has lower confidentiality risk but still requires integrity and availability controls.
 
-Note: Specifications and guidelines can change depending on the type of organization you work for.
+Related concepts: [[INTRO TO CYBER#7. Personally Identifiable Information]], [[EVOLUTION OF CYBER#6. Types of Attacks]]
 
-In addition to the 
-NIST CSF
- and 
-NIST RMF
-, there are several other controls, frameworks, and compliance standards that are important for security professionals to be familiar with to help keep organizations and the people they serve safe.
+---
 
-The Federal Energy Regulatory Commission - North American Electric Reliability Corporation (FERC-NERC)
-FERC-NERC is a regulation that applies to organizations that work with electricity or that are involved with the U.S. and North American power grid. These types of organizations have an obligation to prepare for, mitigate, and report any potential security incident that can negatively affect the power grid. They are also legally required to adhere to the Critical Infrastructure Protection (CIP) Reliability Standards defined by the FERC. 
+## 3. Controls, Frameworks, and Compliance
 
-The Federal Risk and Authorization Management Program (FedRAMP®)
-FedRAMP is a U.S. federal government program that standardizes security assessment, authorization, monitoring, and handling of cloud services and product offerings. Its purpose is to provide consistency across the government sector and third-party cloud providers. 
+### Security controls
 
-Center for Internet Security (CIS®)
-CIS is a nonprofit with multiple areas of emphasis. It provides a set of controls that can be used to safeguard systems and networks against attacks. Its purpose is to help organizations establish a better plan of defense. CIS also provides actionable controls that security professionals may follow if a security incident occurs. 
+**Security controls** are safeguards designed to reduce specific risks.
 
-General Data Protection Regulation (GDPR)
-GDPR is a European Union (E.U.) general data regulation that protects the processing of E.U. residents’ data and their right to privacy in and out of E.U. territory. For example, if an organization is not being transparent about the data they are holding about an E.U. citizen and why they are holding that data, this is an infringement that can result in a fine to the organization. Additionally, if a breach occurs and an E.U. citizen’s data is compromised, they must be informed. The affected organization has 72 hours to notify the E.U. citizen about the breach.
+- Preventive controls reduce the chance of an incident.
+- Detective controls identify suspicious or unauthorized activity.
+- Corrective controls restore systems and limit damage after an incident.
 
-Payment Card Industry Data Security Standard (PCI DSS)
-PCI DSS is an international security standard meant to ensure that organizations storing, accepting, processing, and transmitting credit card information do so in a secure environment. The objective of this compliance standard is to reduce credit card fraud. 
+### Security frameworks
 
-The Health Insurance Portability and Accountability Act (HIPAA)
-HIPAA is a U.S. federal law established in 1996 to protect patients' health information. This law prohibits patient information from being shared without their consent. It is governed by three rules: 
+A **security framework** provides guidelines for building a plan that manages risk and protects data and privacy.
 
-Privacy
+Four core components are:
 
-Security 
+- Identify and document security goals.
+- Set guidelines for achieving those goals.
+- Implement security processes and controls.
+- Monitor results and communicate findings.
 
-Breach notification 
+### Compliance
 
-Organizations that store patient data have a legal obligation to inform patients of a breach because if patients' Protected Health Information (PHI) is exposed, it can lead to identity theft and insurance fraud. PHI relates to the past, present, or future physical or mental health or condition of an individual, whether it’s a plan of care or payments for care. Along with understanding HIPAA as a law, security professionals also need to be familiar with the Health Information Trust Alliance (HITRUST®), which is a security framework and assurance program that helps institutions meet HIPAA compliance.
+**Compliance** means following internal standards and external laws or regulations. Controls and frameworks help organizations implement controls consistently and demonstrate compliance.
 
-International Organization for Standardization (ISO) 
-ISO was created to establish international standards related to technology, manufacturing, and management across borders. It helps organizations improve their processes and procedures for staff retention, planning, waste, and services. 
+---
 
-System and Organizations Controls (SOC type 1, SOC type 2)
-The American Institute of Certified Public Accountants® (AICPA) auditing standards board developed this standard. The SOC1 and SOC2 are a series of reports that focus on an organization's user access policies at different organizational levels such as: 
+## 4. NIST Frameworks
 
-Associate
+The **National Institute of Standards and Technology (NIST)** is a U.S. agency that develops voluntary frameworks and standards.
 
-Supervisor
+### NIST Cybersecurity Framework (CSF)
 
-Manager
+The NIST CSF provides standards, guidelines, and best practices for managing cybersecurity risk. Organizations use it as a baseline for short-term and long-term risk management.
 
-Executive
+### NIST Risk Management Framework (RMF)
 
-Vendor 
+The NIST RMF provides a structured process for integrating risk management into system development and operation.
 
-Others 
+Framework requirements and implementation may vary based on the organization's mission, industry, and legal obligations.
 
-They are used to assess an organization’s financial compliance and levels of risk. They also cover confidentiality, privacy, integrity, availability, security, and overall data safety. Control failures in these areas can lead to fraud.
+---
 
-Pro tip: There are a number of regulations that are frequently revised. You are encouraged to keep up-to-date with changes and explore more frameworks, controls, and compliance. Two suggestions to research: the Gramm-Leach-Bliley Act and the Sarbanes-Oxley Act
+## 5. Major Regulations and Standards
+
+| Name | Purpose |
+|---|---|
+| **FERC-NERC** | Applies to organizations involved with the U.S. and North American power grid; requires preparation for, mitigation of, and reporting of applicable security incidents |
+| **FedRAMP** | Standardizes cloud security assessment, authorization, monitoring, and ongoing handling for U.S. federal agencies and providers |
+| **CIS Controls** | Provides prioritized actions and safeguards for defending systems and networks |
+| **GDPR** | Protects the data and privacy rights of European Union residents, including breach notification within 72 hours by covered organizations |
+| **PCI DSS** | Protects credit card data handled by organizations that store, process, transmit, or accept card payments |
+| **HIPAA** | Protects U.S. health information through privacy, security, and breach notification obligations |
+| **HITRUST** | Provides a security framework and assurance program that supports HIPAA compliance |
+| **ISO** | Establishes international standards for technology, manufacturing, management, and organizational processes |
+| **SOC 1** | Reports on controls relevant to financial reporting |
+| **SOC 2** | Reports on controls for security, availability, processing integrity, confidentiality, and privacy |
+
+Control failures and compliance gaps can increase legal, financial, operational, and reputational risk.
+
+---
+
+## 6. PII and Sensitive PII
+
+**Personally identifiable information (PII)** is information that can identify a person. Examples include a name, email address, phone number, physical address, IP address, or date of birth.
+
+**Sensitive PII (SPII)** requires stricter handling because exposure may cause greater harm. Examples include Social Security numbers, medical information, financial information, and biometric data.
+
+**Protected health information (PHI)** relates to an individual's past, present, or future physical or mental health or treatment and care.
+
+Organizations must handle PII deliberately:
+
+- Collect only what is needed.
+- Store it securely and track where it is located.
+- Limit access to authorized personnel.
+- Disclose or share it only according to policy and law.
+- Notify affected individuals and regulators when required.
+
+Compliance requirements vary by jurisdiction. Complex legal questions should be directed to qualified legal counsel.
+
+Related concept: [[INTRO TO CYBER#7. Personally Identifiable Information]]
+
+---
+
+## 7. Security Ethics
+
+**Security ethics** are guidelines for making appropriate decisions as a cybersecurity professional.
+
+Ethical security professionals:
+
+- Remain unbiased and follow established procedures.
+- Protect confidential and private information.
+- Do not exceed or abuse authorized access.
+- Act honestly and responsibly.
+- Be transparent and rely on evidence.
+- Continue learning and stay informed.
+- Follow applicable laws and organizational policies.
+
+Examples of unethical behavior include:
+
+- Sharing passwords or credentials.
+- Providing unapproved system access.
+- Viewing private records without a legitimate purpose.
+- Searching for information about coworkers or celebrities.
+- Using privileged access for personal benefit.
+- Failing to protect files or data entrusted to the organization.
+
+---
+
+## 8. Confidentiality, Privacy, and Laws
+
+### Confidentiality
+
+Confidentiality as an ethical principle requires respecting privacy and safeguarding proprietary or private information, including PII and SPII.
+
+### Privacy protection
+
+Privacy protection means preventing unauthorized use or disclosure of personal information. A manager's urgency does not override required approval and handling procedures.
+
+### Laws
+
+Laws are rules recognized by a community and enforced by a governing entity. Security professionals must understand that technology and attacker behavior evolve, while legal and ethical obligations remain important.
+
+For example, HIPAA may require an organization to investigate a breach and notify patients if protected health information is exposed.
+
+---
+
+## 9. Counterattacks
+
+Security professionals should defend systems and follow incident response procedures rather than retaliate. Counterattacking can escalate harm, create legal liability, and affect unrelated parties.
+
+### United States
+
+Counterattacks are generally illegal under laws such as the Computer Fraud and Abuse Act and are considered vigilantism. In the United States, only authorized federal government or military personnel may conduct specific approved counteroperations.
+
+### International context
+
+The International Court of Justice describes narrow conditions under which a countermeasure may be considered lawful, including:
+
+- It affects only the party that initiated the attack.
+- It communicates a request to stop.
+- It does not escalate the situation.
+- Its effects can be reversed.
+
+In practice, organizations usually avoid counterattacks because these conditions are difficult to establish and outcomes are difficult to control.
+
+---
+
+## 10. Real-World Ethical Decision Process
+
+When an incident involves a friend, coworker, or senior leader:
+
+1. Remain unbiased.
+2. Follow the organization's incident response plan and policies.
+3. Preserve evidence and document actions.
+4. Limit access and contain the incident.
+5. Escalate through the appropriate approval process.
+6. Protect confidentiality while coordinating authorized investigation.
+
+Privilege and trust require stronger—not weaker—ethical judgment.
+
+---
+
+## 11. Terms and Definitions
+
+| Term | Definition |
+|---|---|
+| **Asset** | An item perceived as having value to an organization |
+| **Availability** | Data and systems are accessible to authorized users |
+| **CIA triad** | Confidentiality, integrity, and availability |
+| **Compliance** | Adherence to internal standards and external laws or regulations |
+| **Confidentiality** | Only authorized users can access specified assets or data |
+| **Integrity** | Data is correct, authentic, and reliable |
+| **PII** | Information used to infer an individual's identity |
+| **SPII** | A type of PII requiring stricter handling |
+| **PHI** | Health information about an individual's past, present, or future health or care |
+| **Privacy protection** | Safeguarding personal information from unauthorized use |
+| **Security controls** | Safeguards designed to reduce specific security risks |
+| **Security ethics** | Guidelines for making appropriate decisions as a security professional |
+| **Security frameworks** | Guidelines for building plans that manage risk and protect data |
+| **Security governance** | Practices that support, define, and direct security efforts |
+| **Security architecture** | A design composed of tools and processes that protect an organization |
+| **Hacktivist** | A person who uses hacking to achieve a political goal |
+
+---
+
+## Key Takeaways
+
+- CIA triad principles guide controls and risk decisions.
+- Assets determine the level of security required.
+- Controls implement safeguards; frameworks organize the work; compliance verifies obligations.
+- PII and SPII require deliberate collection, storage, access, and disclosure controls.
+- Ethical judgment is essential when a situation conflicts with personal loyalty or convenience.
+- Defense and incident response are usually the appropriate action; counterattacks can be illegal and escalate harm.
+- Security laws and frameworks evolve, so professionals must keep learning.
+
+---
+
+## Related Notes
+
+- [[INTRO TO CYBER]] - Core security principles, analyst responsibilities, PII, and phishing
+- [[EVOLUTION OF CYBER]] - Threat actors, malware, attacks, and CISSP domains

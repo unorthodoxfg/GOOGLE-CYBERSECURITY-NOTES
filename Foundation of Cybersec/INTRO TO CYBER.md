@@ -1,4 +1,17 @@
+---
+title: Introduction to Cybersecurity
+tags:
+  - cybersecurity
+  - fundamentals
+  - career
+  - tools
+---
+
 # Introduction to Cybersecurity
+
+---
+
+**Purpose:** Establish the core principles, responsibilities, tools, and career concepts that connect the other Foundation of Cybersecurity notes.
 
 ## 1. Core Purpose
 
@@ -383,4 +396,11 @@ These fundamentals establish the foundation for learning about major security at
 | **Threat** | A circumstance or event that may negatively affect assets |
 | **Threat actor** | A person or group that presents a security risk |
 | **Transferable skills** | Skills developed in other areas that apply to cybersecurity careers |
+
+---
+
+## Related Notes
+
+- [[EVOLUTION OF CYBER]] - Historical attacks, threat actors, malware, and security domains
+- [[PROTECT AGAINST TRV]] - CIA triad controls, frameworks, compliance, PII handling, and ethics
 
