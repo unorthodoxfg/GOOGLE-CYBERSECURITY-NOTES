@@ -305,9 +305,6 @@ Some ransomware communication and data trade occurs on the dark web.
 | Social engineering | Manipulating people to reveal information or grant access |
 | Vulnerability | A weakness that a threat can exploit |
 
-## Attachments
-
-- [Course 1 glossary](../Foundation%20of%20Cybersec/course1glossary.docx)
 
 ## Related Notes
 
