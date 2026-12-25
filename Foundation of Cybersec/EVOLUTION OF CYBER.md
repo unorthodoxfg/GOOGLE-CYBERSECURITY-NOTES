@@ -9,6 +9,12 @@ tags:
 
 # Evolution of Cybersecurity
 
+## Related Notes
+
+- [[INTRO TO CYBER]]
+- [[CYBERTOOLS & PROGRAMMING]]
+- [[PROTECT AGAINST TRV]]
+
 ## 1. Why Study Past Attacks?
 
 Modern attacks often reuse or adapt older techniques. Studying past incidents helps security analysts:

@@ -1,87 +1,204 @@
-​Welcome to the final section of this course! ​Here, we'll be introducing tools and ​programming languages that are ​commonly used in the security field. ​They are essential for monitoring security in ​an organization because they enhance ​efficiency by automating tasks. ​Although we're only introducing ​these concepts and tools at this point, ​later in the program, ​you'll have opportunities to use them in ​a variety of hands-on activities. ​In the following videos, ​you'll learn about security information and ​event management, or SIEM, tools. ​You'll also be introduced to other tools such as ​playbooks and network protocol analyzers. ​Then, you'll learn about the Linux operating system and ​security-related tasks that are initiated through ​programming languages, such as SQL and Python. 
-​For me, SQL is one of the most useful tools. ​It allows me to explore ​all the different data sources we collect, ​and it allows my team to analyze the data for trends. ​Take your time going through the videos ​and if you need to, re-watch them. ​Also know that these tools will be ​discussed in much more detail, ​and you will be able to practice them ​firsthand, later in the certificate program. ​While every organization has their own set of tools and ​training materials that you'll learn to use on the job, ​this program will provide you ​with foundational knowledge that will ​help you succeed in the security industry. ​Let's get started! 
+---
+title: Cybersecurity Tools and Programming
+tags:
+  - cybersecurity
+  - tools
+  - siem
+  - programming
+  - linux
+  - sql
+  - python
+  - portfolio
+---
 
+# Cybersecurity Tools and Programming
 
-en
-​
-Interactive Transcript - Enable basic transcript mode by pressing the escape key
-You may navigate through the transcript using tab. To save a note for a section of text press CTRL + S. To expand your selection you may use CTRL + arrow key. You may contract your selection using shift + CTRL + arrow key. For screen readers that are incompatible with using arrow keys for shortcuts, you can replace them with the H J K L keys. Some screen readers may require using CTRL in conjunction with the alt key
-​As mentioned earlier, ​security is like preparing for a storm. ​If you identify a leak, ​the color or shape of the bucket you ​use to catch the water doesn't matter. ​What is important is mitigating the risks and ​threats to your home, by using the tools available to you. ​As an entry-level security analyst, ​you'll have a lot of tools in ​your toolkit that you can ​use to mitigate potential risks. ​In this video, we'll discuss ​the primary purposes and functions ​of some commonly used security tools. ​And later in the program, ​you'll have hands-on opportunities ​to practice using them. ​Before discussing tools further, ​let's briefly discuss logs, ​which are the source of data that ​the tools we'll cover are designed to organize. 
-​A log is a record of events that ​occur within an organization's systems. ​Examples of security-related logs include records of ​employees signing into their computers ​or accessing web-based services. ​Logs help security professionals identify ​vulnerabilities and potential security breaches. ​The first tools we'll discuss are ​security information and event management tools, ​or SIEM tools. ​A SIEM tool is an application that collects and ​analyzes log data to monitor ​critical activities in an organization. ​The acronym S-I-E-M may be pronounced as 'sim' or 'seem', ​but we'll use 'sim' throughout this program. ​SIEM tools collect real-time, or instant, information, ​and allow security analysts to ​identify potential breaches as they happen. 
-​Imagine having to read pages and pages of ​logs to determine if there are any security threats. ​Depending on the amount of data, ​it could take hours or days. ​SIEM tools reduce the amount of data an analyst must ​review by providing alerts for ​specific types of risks and threats. ​Next, let's go over examples of commonly used SIEM tools: ​Splunk and Chronicle. ​Splunk is a data analysis platform, ​and Splunk Enterprise provides SIEM solutions. ​Splunk Enterprise is a self-hosted tool used to retain, ​analyze, and search an organization's log data. ​Another SIEM tool is Google's Chronicle. 
-​Chronicle is a cloud-native SIEM tool that ​stores security data for search and analysis. ​Cloud-native means that Chronicle ​allows for fast delivery of new features. ​Both of these SIEM tools, and SIEMs in general, ​collect data from multiple places, ​then analyze and filter that data to allow ​security teams to prevent and quickly ​react to potential security threats. ​As a security analyst, ​you may find yourself using SIEM tools to ​analyze filtered events and patterns, ​perform incident analysis, ​or proactively search for threats. ​Depending on your organization's SIEM setup and risk focus, ​the tools and how they function may differ, ​but ultimately, they are all used to mitigate risk. ​Other key tools that you will use in ​your role as a security analyst, ​and that you'll have hands-on ​opportunities to use later in ​the program, are playbooks and network protocol analyzers. ​A playbook is a manual that ​provides details about any operational action, ​such as how to respond to an incident. 
-​Playbooks, which vary from one organization to the next, ​guide analysts in how to ​handle a security incident before, ​during, and after it has occurred. ​Playbooks can pertain to security or ​compliance reviews, access management, ​and many other organizational tasks that ​require a documented process from beginning to end. ​Another tool you may use as ​a security analyst is a network protocol analyzer, ​also called packet sniffer. ​A packet sniffer is a tool designed to ​capture and analyze data traffic within a network. ​Common network protocol analyzers ​include tcpdump and Wireshark. ​As an entry-level analyst, ​you don't have to be an expert in these tools. ​As you continue through ​this certificate program and get more hands-on practice, ​you'll continuously build your understanding of ​how to use these tools to identify, ​assess, and mitigate risks. 
+Cybersecurity tools help analysts monitor systems, investigate activity, automate repetitive work, and reduce risk. Organizations choose tools based on their security needs, technical environment, staffing, and compliance requirements.
 
-Previously, you were introduced to several technical skills that security analysts need to develop. You were also introduced to some tools entry-level security analysts may have in their toolkit. In this reading, you’ll learn more about how technical skills and tools help security analysts mitigate risks.
+## 1. Security Logs
 
-An entry-level analyst’s toolkit
-Every organization may provide a different toolkit, depending on its security needs. As a future analyst, it’s important that you are familiar with industry standard tools and can demonstrate your ability to learn how to use similar tools in a potential workplace. 
+A **log** is a record of events that occur within an organization's systems.
 
-A person with a toolkit with different tools inside
-Security information and event management (SIEM) tools
+Examples include:
 
-A SIEM tool is an application that collects and analyzes log data to monitor critical activities in an organization. A log is a record of events that occur within an organization’s systems. Depending on the amount of data you’re working with, it could take hours or days to filter through log data on your own. SIEM tools reduce the amount of data an analyst must review by providing alerts for specific types of threats, risks, and vulnerabilities.
+- Employee sign-in activity
+- Application access
+- Network connections
+- System errors
+- Security alerts
 
-SIEM tools provide a series of dashboards that visually organize data into categories, allowing users to select the data they wish to analyze. Different SIEM tools have different dashboard types that display the information you have access to. 
+Logs are useful evidence for identifying vulnerabilities, suspicious activity, and potential security breaches. However, large volumes of logs can take hours or days to review manually.
 
-SIEM tools also come with different hosting options, including on-premise and cloud. Organizations may choose one hosting option over another based on a security team member’s expertise. For example, because a cloud-hosted version tends to be easier to set up, use, and maintain than an on-premise version, a less experienced security team may choose this option for their organization.
+## 2. Security Information and Event Management
 
-Network protocol analyzers (packet sniffers)
-A network protocol analyzer, also known as a packet sniffer, is a tool designed to capture and analyze data traffic in a network. This means that the tool keeps a record of all the data that a computer within an organization's network encounters. Later in the program, you’ll have an opportunity to practice using some common network protocol analyzer (packet sniffer) tools. 
+A **security information and event management (SIEM) tool** collects and analyzes log data from multiple sources to monitor critical activity.
 
-Playbooks
-A playbook is a manual that provides details about any operational action, such as how to respond to a security incident. Organizations usually have multiple playbooks documenting processes and procedures for their teams to follow. Playbooks vary from one organization to the next, but they all have a similar purpose: To guide analysts through a series of steps to complete specific security-related tasks. 
+SIEM tools:
 
-For example, consider the following scenario: You are working as a security analyst for an incident response firm. You are given a case involving a small medical practice that has suffered a security breach. Your job is to help with the forensic investigation and provide evidence to a cybersecurity insurance company. They will then use your investigative findings to determine whether the medical practice will receive their insurance payout. 
+- Centralize and correlate security data.
+- Generate alerts for specific threats or risky patterns.
+- Provide dashboards for visual analysis.
+- Support incident investigation and proactive threat searches.
+- Help security teams prevent, detect, and react to threats.
 
-In this scenario, playbooks would outline the specific actions you need to take to conduct the investigation. Playbooks also help ensure that you are following proper protocols and procedures. When working on a forensic case, there are two playbooks you might follow:
+Common SIEM tools include **Splunk Enterprise** and **Google Chronicle**.
 
-The first type of playbook you might consult is called the chain of custody playbook. Chain of custody is the process of documenting evidence possession and control during an incident lifecycle. As a security analyst involved in a forensic analysis, you will work with the computer data that was breached. You and the forensic team will also need to document who, what, where, and why you have the collected evidence. The evidence is your responsibility while it is in your possession. Evidence must be kept safe and tracked. Every time evidence is moved, it should be reported. This allows all parties involved to know exactly where the evidence is at all times.
+| Tool | Hosting and purpose |
+|---|---|
+| Splunk Enterprise | A self-hosted data analysis platform for retaining, analyzing, and searching organization log data |
+| Google Chronicle | A cloud-native SIEM that stores and analyzes security data |
 
-The second playbook your team might use is called the protecting and preserving evidence playbook. Protecting and preserving evidence is the process of properly working with fragile and volatile digital evidence. As a security analyst, understanding what fragile and volatile digital evidence is, along with why there is a procedure, is critical. As you follow this playbook, you will consult the order of volatility, which is a sequence outlining the order of data that must be preserved from first to last. It prioritizes volatile data, which is data that may be lost if the device in question powers off, regardless of the reason. While conducting an investigation, improper management of digital evidence can compromise and alter that evidence. When evidence is improperly managed during an investigation, it can no longer be used. For this reason, the first priority in any investigation is to properly preserve the data. You can preserve the data by making copies and conducting your investigation using those copies.
+Cloud-native tools can deliver updates and features quickly. Organizations choose hosting and tool configurations based on expertise, cost, compliance needs, and risk priorities.
 
-Key takeaways
-In this reading, you learned about a few tools a security analyst may have in their toolkit, depending on where they work. You also explored two important types of playbooks: chain of custody and protecting and preserving evidence. However, these are only two procedures that occur at the beginning of a forensic investigation. If forensic investigations interest you, you are encouraged to further explore this career path or security practice. In the process, you may learn about forensic tools that you want to add to your toolkit. While all of the forensic components that make up an investigation will not be covered in this certificate program, some forensic concepts will be discussed in later courses.
+## 3. Playbooks
 
-​As we discussed previously, ​organizations use a variety of tools, such as SIEMs, ​playbooks, and packet sniffers to better manage, ​monitor, and analyze security threats. ​But those aren't the only tools in an analyst's toolkit. ​Analysts also use programming languages and ​operating systems to accomplish essential tasks. ​In this video, we'll introduce you to Python and ​SQL programming, and the Linux operating system. ​All of which you'll have an opportunity to practice ​using later in the certificate program. ​Organizations can use programming to create ​a specific set of instructions ​for a computer to execute tasks. ​Programming allows analysts to ​complete repetitive tasks and ​processes with a high degree of accuracy and efficiency. 
-​It also helps reduce the risk of human error, and can ​save hours or days ​compared to performing the work manually. ​Now that you're aware of what ​programming languages are used for, ​let's discuss ​a specific and related operating system called ​Linux, and two programming languages: SQL and Python. ​Linux is an open-source, or ​publicly available, operating system. ​Unlike other operating systems you may be familiar with, ​for example MacOS or Windows, ​Linux relies on a command line ​as the primary user interface. ​Linux itself is not a programming language, ​but it does allow for the use of ​text-based commands between the user ​and the operating system. ​You'll learn more about Linux later in the program. ​A common use of Linux for ​entry-level security analysts is ​examining logs to better ​understand what's occurring in a system. 
-​For example, you might ​find yourself using commands to review ​an error log when investigating ​uncommonly high network traffic. ​Next, let's discuss SQL. ​SQL stands for Structured Query Language. ​SQL is a programming language used to create, ​interact with, and request information from a database. ​A database is an organized collection ​of information or data. ​There may be millions of data points in a database. ​So an entry-level security analyst would use SQL to ​filter through the data points ​to retrieve specific information. 
-​The last programming language we'll introduce is Python. ​Security professionals can use ​Python to perform tasks that are ​repetitive and time-consuming and that ​require a high level of detail and accuracy. ​As a future analyst, ​it's important to understand that ​every organization's toolkit may be ​somewhat different based on their security needs. ​The main point is that you're familiar with ​some industry standard tools because that will show ​employers that you have the ability to learn how to use ​their tools to protect ​the organization and the people it serves. ​You're doing great! ​Later in the course, you'll learn more about Linux and ​programming languages, and you'll practice ​using these tools in security-related scenarios. 
+A **playbook** is a documented process that explains how to perform a security or operational task. Playbooks guide analysts before, during, and after a security incident and help teams follow consistent procedures.
 
-Previously, you were introduced to programming, operating systems, and tools commonly used by cybersecurity professionals. In this reading, you’ll learn more about programming and operating systems, as well as other tools that entry-level analysts use to help protect organizations and the people they serve. 
+Playbooks may cover:
 
-Tools and their purposes
-Programming 
-Programming is a process that can be used to create a specific set of instructions for a computer to execute tasks. Security analysts use programming languages, such as Python, to execute automation. Automation is the use of technology to reduce human and manual effort in performing common and repetitive tasks. Automation also helps reduce the risk of human error.
+- Incident response
+- Compliance reviews
+- Access management
+- Forensic investigations
+- Evidence handling
 
-Another programming language used by analysts is called Structured Query Language (SQL). SQL is used to create, interact with, and request information from a database. A database is an organized collection of information or data. There can be millions of data points in a database. A data point is a specific piece of information. 
+### Chain of custody playbook
 
-Operating systems
-An operating system is the interface between computer hardware and the user. Linux®, macOS®, and Windows are operating systems. They each offer different functionality and user experiences. 
+**Chain of custody** documents evidence possession and control throughout an incident.
 
-Previously, you were introduced to Linux as an open-source operating system. Open source means that the code is available to the public and allows people to make contributions to improve the software. Linux is not a programming language; however, it does involve the use of a command line within the operating system. A command is an instruction telling the computer to do something. A command-line interface is a text-based user interface that uses commands to interact with the computer. You will learn more about Linux, including the Linux kernel and GNU, in a later course.
+- Record who collected, received, or transferred evidence.
+- Record what evidence exists and where it is stored.
+- Record every transfer and maintain an audit trail.
+- Keep evidence secure and limit access to authorized personnel.
 
-Web vulnerability
-A web vulnerability is a unique flaw in a web application that a threat actor could exploit by using malicious code or behavior, to allow unauthorized access, data theft, and malware deployment.
+### Protecting and preserving evidence
 
-To stay up-to-date on the most critical risks to web applications, review the 
-Open Web Application Security Project (OWASP) Top 10
-.
+Digital evidence can be fragile or volatile. The **order of volatility** prioritizes the preservation of data most likely to be lost first.
 
-Antivirus software
-Antivirus software is a software program used to prevent, detect, and eliminate malware and viruses. It is also called anti-malware. Depending on the type of antivirus software, it can scan the memory of a device to find patterns that indicate the presence of malware. 
+Best practice:
 
-Intrusion detection system 
-An intrusion detection system (IDS) is an application that monitors system activity and alerts on possible intrusions. The system scans and analyzes network packets, which carry small amounts of data through a network. The small amount of data makes the detection process easier for an IDS to identify potential threats to sensitive data. Other occurrences an IDS might detect can include theft and unauthorized access.
+1. Preserve volatile evidence before it disappears.
+2. Make and verify evidence copies.
+3. Conduct the investigation on copies.
+4. Use documented procedures to prevent evidence alteration.
+5. Escalate legal or evidence-handling questions when required.
 
-Encryption
-Encryption makes data unreadable and difficult to decode for an unauthorized user; its main goal is to ensure confidentiality of private data. Encryption is the process of converting data from a readable format to a cryptographically encoded format. Cryptographic encoding means converting plaintext into secure ciphertext. Plaintext is unencrypted information and secure ciphertext is the result of encryption.  
+## 4. Network Protocol Analyzers
 
-Note: Encoding and encryption serve different purposes. Encoding uses a public conversion algorithm to enable systems that use different data representations to share information.    
+A **network protocol analyzer**, also called a **packet sniffer**, captures and analyzes network traffic.
 
-Penetration testing 
-Penetration testing, also called pen testing, is the act of participating in a simulated attack that helps identify vulnerabilities in systems, networks, websites, applications, and processes. It is a thorough risk assessment that can evaluate and identify external and internal threats as well as weaknesses.
+Common tools include:
 
-Key takeaways
-In this reading, you learned more about programming and operating systems. You were also introduced to several new tools and processes. Every organization selects their own set of tools. Therefore, the more tools you know, the more valuable you are to an organization. Tools help security analysts complete their tasks more efficiently and effectively.
+- **tcpdump**
+- **Wireshark**
 
+These tools help analysts examine packets, network behavior, protocols, and signs of suspicious communication. Packet analysis complements SIEM monitoring and incident investigation.
+
+## 5. Operating Systems
+
+An **operating system** provides the interface between computer hardware and the user.
+
+Common operating systems include:
+
+- Linux
+- macOS
+- Windows
+
+### Linux
+
+**Linux** is an open-source operating system that primarily uses a command-line interface. Open source means the source code is publicly available for use and contribution.
+
+Linux is not a programming language. It supports text-based commands that allow users to:
+
+- Navigate and manage the file system.
+- Inspect system and application logs.
+- Manage processes and permissions.
+- Automate security tasks.
+
+Entry-level analysts commonly use Linux commands to investigate unusual activity, such as unusually high network traffic.
+
+## 6. Programming and Automation
+
+**Programming** creates a specific set of instructions for a computer to execute tasks.
+
+**Automation** uses technology to reduce manual effort and human error in common, repetitive work. Automation can save significant time and improve consistency, but its instructions still require appropriate review and testing.
+
+### Python
+
+**Python** is used to perform repetitive, time-consuming, or detail-intensive security tasks. Analysts may use it to:
+
+- Parse log or text files.
+- Automate repeated checks.
+- Process and analyze datasets.
+- Support security investigations and reporting.
+
+### SQL
+
+**Structured Query Language (SQL)** creates, interacts with, and requests information from databases.
+
+A **database** is an organized collection of data. A **data point** is a specific piece of information.
+
+Analysts use SQL to filter and retrieve records from potentially very large datasets, identify patterns, and support investigations.
+
+## 7. Additional Security Tools
+
+### Web vulnerability
+
+A **web vulnerability** is a flaw in a web application that a threat actor could exploit to gain unauthorized access, steal data, or deploy malware.
+
+Organizations can track high-risk web application issues using the OWASP Top 10.
+
+### Antivirus software
+
+**Antivirus software**, also called anti-malware, prevents, detects, and removes malware and viruses. Some products scan memory or files for patterns associated with malicious software.
+
+### Intrusion detection system
+
+An **intrusion detection system (IDS)** monitors system activity and alerts analysts to possible intrusions. It may inspect network packets, unauthorized access attempts, theft, or unusual behavior.
+
+### Encryption
+
+**Encryption** converts readable plaintext into encoded ciphertext so unauthorized users cannot read the data. The primary security goal is **confidentiality**.
+
+Encryption and encoding serve different purposes:
+
+- Encryption protects data confidentiality.
+- Encoding changes data representation to enable sharing between systems using public algorithms.
+
+### Penetration testing
+
+**Penetration testing** is an authorized simulation of attacks used to identify vulnerabilities in systems, networks, websites, applications, and processes.
+
+It evaluates potential weaknesses and threats before a real threat actor exploits them.
+
+## 8. Cybersecurity Portfolio
+
+A cybersecurity portfolio demonstrates practical education, skills, and knowledge. It can include professional documents, security audits, network analysis, Linux work, SQL queries, vulnerability assessments, incident journals, scripts, and resumes.
+
+Portfolio options include:
+
+- A documents folder
+- Google Drive or Dropbox
+- Google Sites
+- A Git repository such as GitHub or GitLab
+
+Do not include private, copyrighted, or proprietary information. Keep portfolio sites private until they are complete and ready to share.
+
+### Professional statement materials
+
+- [Professional statement outline](./ycHXR8sxRVaBUtZtDdKGzg_56029f0de6ce408aaa48eabc9a6515f1_Professional-statement-outline.docx)
+- [Refine your professional statement](./puk2EvvXQNSPz-Z7xL7s5g_e598db864e4e457cb9e1eb18967488f1_Refine-your-professional-statement.docx)
+- [Professional statement exemplar](./IH327Q-mQY6Cu24XQq1oSA_15b500be504a41dd9cb06f28896300f1_Professional-statement-exemplar.docx)
+
+A strong professional statement:
+
+- Is brief and authentic.
+- States strengths, values, interests, and career goals.
+- Explains how the candidate can support organizational security goals.
+- Is updated as skills and knowledge grow.
+
+## Related Notes
+
+- [[INTRO TO CYBER]]
+- [[EVOLUTION OF CYBER]]
+- [[PROTECT AGAINST TRV]]
