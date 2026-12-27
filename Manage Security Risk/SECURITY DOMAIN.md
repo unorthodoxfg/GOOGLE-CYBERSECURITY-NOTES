@@ -312,3 +312,4 @@ Some ransomware communication and data trade occurs on the dark web.
 - [[EVOLUTION OF CYBER]]
 - [[CYBERTOOLS & PROGRAMMING]]
 - [[PROTECT AGAINST TRV]]
+- [[SECURITY FRAMEWORK]]

@@ -258,3 +258,4 @@ Privilege and trust require stronger—not weaker—ethical judgment.
 
 - [[INTRO TO CYBER]] - Core security principles, analyst responsibilities, PII, and phishing
 - [[EVOLUTION OF CYBER]] - Threat actors, malware, attacks, and CISSP domains
+- [[../Manage Security Risk/SECURITY FRAMEWORK]] - NIST, OWASP, controls, principles, and audits

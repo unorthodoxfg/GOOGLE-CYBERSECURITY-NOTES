@@ -15,6 +15,7 @@ tags:
 - [[CYBERTOOLS & PROGRAMMING]]
 - [[PROTECT AGAINST TRV]]
 - [[SECURITY DOMAIN]]
+- [[../Manage Security Risk/SECURITY FRAMEWORK]]
 
 ## 1. Why Study Past Attacks?
 
