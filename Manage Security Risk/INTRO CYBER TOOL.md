@@ -203,3 +203,4 @@ Metrics help analysts assess tool performance and determine whether controls are
 - [[../../Foundation of Cybersec/INTRO TO CYBER.md]] - Analyst responsibilities and core security concepts
 - [[SECURITY FRAMEWORK.md]] - Controls, audits, and security governance
 - [[SECURITY DOMAIN.md]] - Security operations and the CISSP domains
+- [[USE PLAYBOOK]] - Incident response playbooks and response phases
