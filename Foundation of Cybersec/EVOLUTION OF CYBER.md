@@ -9,14 +9,6 @@ tags:
 
 # Evolution of Cybersecurity
 
-## Related Notes
-
-- [[INTRO TO CYBER]]
-- [[CYBERTOOLS & PROGRAMMING]]
-- [[PROTECT AGAINST TRV]]
-- [[SECURITY DOMAIN]]
-- [[../Manage Security Risk/SECURITY FRAMEWORK]]
-
 ## 1. Why Study Past Attacks?
 
 Modern attacks often reuse or adapt older techniques. Studying past incidents helps security analysts:
@@ -283,5 +275,7 @@ During a suspected breach:
 
 ## Related Notes
 
-- [[INTRO TO CYBER]] - Core CIA principles, analyst responsibilities, PII, and phishing
+- [[INTRO TO CYBER]] - CIA principles, analyst responsibilities, PII, and phishing
+- [[CYBERTOOLS & PROGRAMMING]] - Common security tools and practical analyst skills
 - [[PROTECT AGAINST TRV]] - Controls, frameworks, compliance, PII handling, and security ethics
+- [[../NETWORK ARCHITECTURE]] - Network communication, devices, protocols, and the TCP/IP and OSI models
