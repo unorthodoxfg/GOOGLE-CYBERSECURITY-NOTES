@@ -11,150 +11,190 @@ tags:
 
 # Network Architecture
 
-## What Is a Network?
+## 1. What Is a Network?
 
-A **network** is a group of connected devices that communicate and share data or services. Devices connect over wired or wireless links and send information as **packets**.
+A **network** is a group of connected devices that communicate and share data or services.
 
-- A **local area network (LAN)** covers a limited area, such as a home, school, or office.
-- A **wide area network (WAN)** connects networks over a larger geographic area.
-- The internet is a global network of interconnected networks.
+Devices send information as packets through wired or wireless connections.
 
-Devices use different addresses for communication:
+| Network type | Purpose |
+|---|---|
+| **Local area network (LAN)** | Connects devices in a limited area, such as a home, school, or office |
+| **Wide area network (WAN)** | Connects networks across a larger geographic area |
+| **Internet** | A global network of interconnected networks |
 
-- An **IP address** identifies a host or network for routing between networks.
-- A **media access control (MAC) address** identifies a network interface on its local link.
+---
 
-## Common Network Devices
+## 2. Network Addresses
 
-### Endpoints and servers
+| Address | Purpose |
+|---|---|
+| **IP address** | Identifies a host or network for routing data between networks |
+| **MAC address** | Identifies a network interface on a local network link |
+| **Public IP address** | Identifies a network to the internet and is assigned by an internet service provider |
+| **Private IP address** | Identifies devices within a local network and is not directly routable from the internet |
 
-Computers, phones, printers, and other connected devices are **endpoints**. A **server** provides data or services to **clients**, which send requests. Examples include DNS, file, and mail servers.
+### IP address versions
 
-### Firewalls
+- **IPv4** uses four decimal numbers separated by periods, such as `198.51.100.0`.
+- IPv4 has about 4.3 billion possible addresses.
+- IPv4 address exhaustion led to the development of **IPv6**.
+- **IPv6** uses eight groups of hexadecimal characters separated by colons, such as `2002:0db8::ff21:0023:1234`.
+- IPv6 provides a much larger address space and can reduce some private-address collisions found in IPv4.
 
-A **firewall** monitors and filters network traffic according to configured rules. Firewalls can restrict incoming and outgoing traffic, but they are only one part of a defense strategy.
+### MAC addresses
 
-### Hubs and switches
+A MAC address is a unique alphanumeric identifier assigned to a network interface. A switch reads destination MAC addresses and uses a MAC address table to forward frames toward the correct local port.
 
-- A **hub** repeats received traffic to all connected ports. This can expose traffic to devices that do not need it, so hubs are uncommon in modern networks.
-- A **switch** forwards traffic within a local network toward the intended device, using MAC address information.
+---
 
-### Routers
+## 3. Common Network Devices
 
-A **router** connects different networks and forwards packets based on IP routing information. It selects a path toward the destination network. Some routers also provide firewall features.
+| Device | Function |
+|---|---|
+| **Endpoint** | An end-user or connected device, such as a computer, phone, or printer |
+| **Server** | Provides data or services to clients |
+| **Firewall** | Filters incoming and outgoing traffic using configured rules |
+| **Hub** | Broadcasts received traffic to every connected port |
+| **Switch** | Forwards local traffic toward the intended device using MAC addresses |
+| **Router** | Connects networks and forwards packets using IP routing information |
+| **Modem** | Connects a local network to an internet service provider |
+| **Wireless access point (WAP)** | Allows wireless devices to join a network |
 
-### Modems and wireless access points
+Servers include DNS, file, mail, and web servers. Routers may also include firewall features. Although useful, a firewall is only one part of a complete defense strategy.
 
-- A **modem** connects a local network to an internet service provider (ISP) by translating signals used by the ISP connection. Modems are often combined with routers in home equipment.
-- A **wireless access point (WAP)** provides Wi-Fi connectivity, allowing wireless devices to join a network.
+---
 
-## Network Diagrams
+## 4. Network Diagrams
 
-A **network diagram** maps devices and how they connect. Analysts and network administrators use diagrams to understand network architecture, identify important systems and trust boundaries, and plan monitoring and protection.
+A **network diagram** maps devices and how they connect.
 
-Common diagram elements include endpoints, servers, switches, routers, firewalls, wireless access points, and connections between them. Diagrams should reflect the actual network and be updated as it changes.
+Analysts and network administrators use diagrams to:
 
-## Cloud Networking
+- Understand network architecture.
+- Identify important systems and trust boundaries.
+- Plan monitoring and security controls.
+- Investigate incidents and troubleshoot failures.
 
-**Cloud computing** uses remote servers, applications, and network services hosted by a cloud service provider (CSP), rather than relying only on equipment at an organization's own site.
+Diagrams should reflect the actual network and be updated as the environment changes.
 
-A CSP operates data centers and offers services through APIs and web consoles. Organizations may use cloud services for computing, storage, applications, and networking.
+---
 
-### Cloud service models
+## 5. Packets and Network Performance
 
-- **Software as a service (SaaS):** The CSP operates an application that customers use remotely.
-- **Infrastructure as a service (IaaS):** The CSP provides configurable computing, storage, and networking resources.
-- **Platform as a service (PaaS):** The CSP provides a platform and tools for building and running applications.
+Packets contain addressing and control information used to move data across a network.
 
-### Hybrid and multi-cloud environments
+| Term | Meaning |
+|---|---|
+| **Data packet** | A basic unit of information sent between devices |
+| **Datagram** | A packet used by connectionless protocols such as UDP |
+| **Bandwidth** | Maximum data transmission capacity, measured in bits per second |
+| **Speed** | The rate at which a device sends or receives data |
+| **Throughput** | Data successfully transferred over time |
+| **Latency** | Time required for data to travel between endpoints |
+| **Packet loss** | Packets that fail to reach their destination |
 
-- A **hybrid cloud** combines cloud services with an organization's on-premises systems.
-- A **multi-cloud** environment uses services from more than one CSP.
+Unexpected performance changes may indicate congestion, a fault, or a security issue. They are investigation signals, not proof of an attack.
 
-Organizations choose these arrangements for flexibility, cost, control, or availability. They still need to manage identity, access, configuration, and network security across each environment.
+### Packet sniffing
 
-### Software-defined networking
+**Packet sniffing** captures and inspects network packets for troubleshooting or security monitoring.
 
-**Software-defined networking (SDN)** uses software to configure and manage network behavior. Cloud platforms can provide virtual switches, routers, and firewalls. SDN can make network changes more flexible and centralized, but configurations and access controls still need careful management.
+Analysts should use authorized tools and follow privacy, evidence-handling, and organizational procedures.
 
-### Cloud benefits and tradeoffs
+---
 
-- **Scalability:** Resources can be adjusted as demand changes.
-- **Cost:** Organizations can pay for services they use instead of purchasing all infrastructure up front.
-- **Availability:** Providers may offer resilient services, but organizations must understand service dependencies and plan for outages.
-- **Security responsibility:** Cloud providers and customers have different responsibilities. Customers still need to secure identities, data, configurations, and connections.
+## 6. IPv4 Packet Structure
 
-## Packets and Network Performance
+An IPv4 packet is divided into a header and a data section.
 
-Packets carry data across a network. They contain addressing and control information used to deliver their contents. Routers use IP information to forward packets between networks; local network devices use link-layer information to deliver them on a local segment.
+- The header contains routing and protocol information.
+- The data section contains the transmitted message, such as web or email data.
+- An IPv4 header ranges from 20 to 60 bytes.
+- The maximum size of an IPv4 packet is 65,535 bytes.
+- Larger transmissions may be divided into fragments and reassembled at the destination.
 
-- **Bandwidth** is the capacity of a connection to carry data over time.
-- **Throughput** is the amount of data successfully transferred over time.
-- **Latency** is the time it takes data to travel between endpoints.
-- **Packet loss** occurs when packets fail to reach their destination.
+| Header field | Purpose |
+|---|---|
+| **Version** | Identifies the IP version used by the packet |
+| **Header length** | Indicates where the header ends and data begins |
+| **Type of service** | Helps routers prioritize delivery |
+| **Total length** | Gives the complete packet length, including header and data |
+| **Identification** | Identifies fragments belonging to the original packet |
+| **Flags** | Provides fragmentation information |
+| **Fragmentation offset** | Indicates where a fragment belongs in the original packet |
+| **Time to live (TTL)** | Limits how many routers can forward the packet |
+| **Protocol** | Identifies the protocol used for the packet data |
+| **Header checksum** | Helps detect corruption in the IPv4 header |
+| **Source IP address** | Identifies the sending device |
+| **Destination IP address** | Identifies the destination device |
+| **Options** | Provides optional routing and security information |
 
-Unexpected changes in these measures may indicate congestion, a fault, or a security issue. They are signals to investigate, not proof of an attack by themselves.
+Analyzing packet fields can reveal a packet's source, destination, protocol, and routing behavior. This information can help analysts assess security implications.
 
-**Packet sniffing** is capturing and inspecting network packets. It can help with troubleshooting and security monitoring. Analysts should use authorized tools and follow privacy and evidence-handling requirements.
+---
 
-## TCP/IP Model
+## 7. TCP/IP Model
 
-The **TCP/IP model** is a four-layer framework for describing how network communication is organized. It helps network professionals discuss where a problem or security event may be occurring.
+The **TCP/IP model** is a four-layer framework that describes how network communication is organized.
 
 | Layer | Main purpose | Examples |
 |---|---|---|
-| **Application** | Provides network services used by applications | HTTP, DNS, SMTP, SSH |
-| **Transport** | Carries data between application endpoints and uses port numbers | TCP, UDP |
+| **Application** | Provides network services used by applications | HTTP, HTTPS, DNS, SMTP, SSH |
+| **Transport** | Carries data between application endpoints | TCP, UDP |
 | **Internet** | Addresses and routes packets between networks | IP, ICMP |
-| **Network access** | Moves data across the local network link | Ethernet, Wi-Fi, ARP |
+| **Network access** | Moves data across a local network link | Ethernet, Wi-Fi, ARP |
 
 ### Network access layer
 
-This layer covers communication on a local network link, including link-level addressing and the physical means of transmission. Ethernet and Wi-Fi operate here. The **Address Resolution Protocol (ARP)** helps map an IPv4 address to a MAC address on a local network.
+The network access layer covers local link addressing and physical transmission.
+
+- Ethernet and Wi-Fi operate at this layer.
+- The **Address Resolution Protocol (ARP)** maps an IPv4 address to a MAC address on a local network.
 
 ### Internet layer
 
-This layer handles IP addressing and packet routing between networks.
+The internet layer handles IP addressing and routing between networks.
 
-- **Internet Protocol (IP)** provides addressing and routing for packets. IP itself does not guarantee delivery.
-- **Internet Control Message Protocol (ICMP)** carries error and diagnostic messages, such as reports about unreachable destinations.
+- **IP** provides addressing and routing but does not guarantee delivery.
+- **ICMP** carries error and diagnostic messages, such as destination unreachable and time exceeded.
 
 ### Transport layer
 
-The transport layer carries data between services on hosts. Port numbers identify transport-layer endpoints.
+The transport layer carries data between services on hosts. Port numbers identify transport endpoints.
 
-- **Transmission Control Protocol (TCP)** is connection-oriented and provides ordered, reliable delivery through mechanisms such as acknowledgments and retransmission.
-- **User Datagram Protocol (UDP)** is connectionless and does not guarantee delivery or ordering. It can suit applications that prioritize low delay or handle reliability themselves.
+- **Transmission Control Protocol (TCP)** is connection-oriented and supports ordered, reliable delivery through acknowledgments and retransmission.
+- **User Datagram Protocol (UDP)** is connectionless and does not guarantee delivery or ordering.
 
 ### Application layer
 
-This layer includes protocols used by applications and services. Examples include:
-
-- **HTTP/HTTPS:** Web communication; HTTPS protects the connection using TLS.
-- **DNS:** Resolves domain names to IP addresses.
-- **SMTP:** Sends email between mail systems.
-- **SSH:** Provides secure remote access.
-- **FTP:** Transfers files, but does not encrypt data by default.
+| Protocol | Purpose |
+|---|---|
+| **HTTP/HTTPS** | Transfers web content; HTTPS encrypts the connection with TLS |
+| **DNS** | Resolves domain names to IP addresses |
+| **SMTP** | Transfers email between mail systems |
+| **SSH** | Provides secure remote access |
+| **FTP** | Transfers files but does not encrypt data by default |
 
 Application protocols rely on lower layers to move data across the network.
 
-## OSI Model
+---
 
-The **Open Systems Interconnection (OSI) model** is a seven-layer reference model used to describe network communication. It gives network and security teams a shared vocabulary for troubleshooting and discussing where a function occurs.
+## 8. OSI Model
+
+The **Open Systems Interconnection (OSI) model** is a seven-layer reference model used to describe network communication.
 
 | Layer | Name | Main purpose |
 |---|---|---|
 | **7** | Application | Network services used by applications |
-| **6** | Presentation | Data representation, formatting, compression, and encryption functions |
+| **6** | Presentation | Data formatting, compression, and encryption |
 | **5** | Session | Establishes, manages, and ends communication sessions |
-| **4** | Transport | Delivers data between hosts and manages segmentation and transport behavior |
+| **4** | Transport | Delivers data between hosts and manages transport behavior |
 | **3** | Network | Routes packets between networks using logical addresses |
-| **2** | Data link | Moves frames across a local link using link-layer addressing |
-| **1** | Physical | Transmits bits through physical media, such as cables or radio signals |
+| **2** | Data link | Moves frames across a local link using MAC addresses |
+| **1** | Physical | Transmits bits through cables or radio signals |
 
 ### Mapping TCP/IP to OSI
-
-The models describe communication at different levels of detail. A common mapping is:
 
 | TCP/IP layer | Corresponding OSI layers |
 |---|---|
@@ -163,27 +203,64 @@ The models describe communication at different levels of detail. A common mappin
 | Internet | Network (3) |
 | Network access | Data link and Physical (2–1) |
 
-This mapping is a practical guide rather than a strict one-to-one match. Protocol implementations and troubleshooting boundaries can span multiple layers.
+This mapping is a practical guide rather than a strict one-to-one match.
 
-## Network Security Analyst Focus
+---
+
+## 9. Cloud Networking
+
+**Cloud computing** uses remote servers, applications, storage, and network services hosted by a cloud service provider rather than relying only on local equipment.
+
+### Cloud service models
+
+| Model | Responsibility |
+|---|---|
+| **Software as a service (SaaS)** | The provider operates an application used remotely |
+| **Infrastructure as a service (IaaS)** | The provider supplies configurable computing, storage, and networking resources |
+| **Platform as a service (PaaS)** | The provider supplies a platform and tools for developing and running applications |
+
+### Cloud environments
+
+- A **hybrid cloud** combines cloud services with on-premises systems.
+- A **multi-cloud** environment uses services from more than one cloud provider.
+
+### Software-defined networking
+
+**Software-defined networking (SDN)** uses software to configure and manage network behavior. Cloud platforms can provide virtual switches, routers, and firewalls.
+
+### Cloud benefits and tradeoffs
+
+- **Scalability:** Resources can adjust to demand.
+- **Cost:** Organizations can pay for services as they use them.
+- **Availability:** Providers offer resilient services, but outages and service dependencies still require planning.
+- **Security responsibility:** Providers and customers share responsibility. Customers must secure identities, data, configurations, and connections.
+
+---
+
+## 10. Network Security Analyst Focus
 
 When reviewing a network or an alert, an analyst may:
 
-- Compare observed traffic with the expected network diagram and normal behavior.
-- Review logs and packet metadata to understand source, destination, protocol, and timing.
+- Compare observed traffic with an approved network diagram and normal behavior.
+- Review logs and packet metadata for source, destination, protocol, and timing.
 - Check that firewalls and other controls match approved requirements.
-- Investigate unusual traffic patterns while considering benign causes such as configuration changes or high demand.
-- Use the TCP/IP and OSI models to describe where a communication problem or suspicious activity may occur.
-- Escalate suspected incidents and follow the organization's response and evidence-handling procedures.
+- Investigate unusual traffic patterns while considering benign causes.
+- Use the TCP/IP and OSI models to identify the affected layer.
+- Escalate suspected incidents and follow evidence-handling procedures.
 
-## Key Takeaways
+---
+
+## 11. Key Takeaways
 
 - Networks connect endpoints and services through wired or wireless links.
-- Switches forward traffic within local networks; routers forward traffic between networks.
-- Firewalls filter traffic, while diagrams help explain how systems and controls fit together.
-- Cloud and SDN services make network resources more flexible but do not remove the need for security management.
-- TCP/IP and OSI are conceptual models that help describe network communication and troubleshoot issues.
-- Traffic measurements and packet inspection support analysis, but should be interpreted in context.
+- Switches forward frames within local networks; routers forward packets between networks.
+- Firewalls filter traffic, while network diagrams explain systems and trust boundaries.
+- IPv4 and IPv6 provide network addressing, while MAC addresses identify local interfaces.
+- TCP/IP and OSI are conceptual models used for analysis and troubleshooting.
+- Cloud and software-defined networks increase flexibility but still require identity, configuration, and access management.
+- Packet measurements and inspection should always be interpreted in context.
+
+---
 
 ## Related Notes
 
